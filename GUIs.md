@@ -55,10 +55,14 @@ public class YourCluster extends GuiCluster<YourCache> {
     @Override
     public void onInit() {
         //Called on initialization! Used to register GuiWindows and Buttons.
+        registerWindow();
+        registerButton();
     }
 
 }
 ```
+
+
 <br>
 
 #### GuiWindow
@@ -74,6 +78,7 @@ public class YourWindow extends GuiWindow<YourCache> {
     @Override
     public void onInit() {
         //Called on initialization. Used to register Buttons.
+        registerButton();
     }
 
     @Override
