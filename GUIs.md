@@ -25,8 +25,8 @@ The GUI API follows a structure to make it consistent as possible and easily man
 
 It has the following main parts:
 - InventoryAPI - contains all of the data and is the parent of everything.
-- GuiCluster - a cluster of multiple GuiWindows.
-- GuiWindow - a window that contains all the logic and buttons to render the items into the Inventory.
+- [GuiCluster](https://github.com/WolfyScript/WolfyUtilities/wiki/GuiCluster) - a cluster of multiple GuiWindows.
+- [GuiWindow](https://github.com/WolfyScript/WolfyUtilities/wiki/GuiWindow) - a window that contains all the logic and buttons to render the items into the Inventory.
 
 ## 
 
@@ -41,57 +41,5 @@ InventoryAPI<CustomCache> invAPI = api.getInventoryAPI(CustomCache.class);
 InventoryAPI<YourCache> invAPI = api.getInventoryAPI(YourCache.class);
 ```
 <br>
-
-#### GuiCluster
-They contain multiple GuiWindows and Buttons.
-To create a GuiCluster you need to create a class that extends it.
-```java
-public class YourCluster extends GuiCluster<YourCache> {
-
-    public YourCluster (InventoryAPI<YourCache> inventoryAPI, String id) {
-        super(inventoryAPI, id);
-    }
-
-    @Override
-    public void onInit() {
-        //Called on initialization! Used to register GuiWindows and Buttons.
-        registerWindow();
-        registerButton();
-    }
-
-}
-```
-
-
-<br>
-
-#### GuiWindow
-They contain local Buttons and manage the logic to render the Buttons into the inventory.
-They are very similar to the GuiCluster and you need to create a class and extend it.
-```java
-public class YourWindow extends GuiWindow<YourCache> {
-
-    public YourWindow(GuiCluster<YourCache> guiCluster, String key, int size) {
-        super(guiCluster, key, size);
-    }
-
-    @Override
-    public void onInit() {
-        //Called on initialization. Used to register Buttons.
-        registerButton();
-    }
-
-    @Override
-    public void onUpdateSync(GuiUpdate<YourCache> guiUpdate) {
-        //Updated sync
-    }
-
-    @Override
-    public void onUpdateAsync(GuiUpdate<YourCache> update) {
-        //Updated async
-    }
-
-}
-```
 
  
