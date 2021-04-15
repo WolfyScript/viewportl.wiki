@@ -27,6 +27,7 @@ It has the following main parts:
 - InventoryAPI - contains all of the data and is the parent of everything.
 - [GuiCluster](https://github.com/WolfyScript/WolfyUtilities/wiki/GuiCluster) - a cluster of multiple GuiWindows.
 - [GuiWindow](https://github.com/WolfyScript/WolfyUtilities/wiki/GuiWindow) - a window that contains all the logic and buttons to render the items into the Inventory.
+- [Buttons](https://github.com/WolfyScript/WolfyUtilities/wiki/Buttons) - used to render interactive ItemStacks into the GUI.
 
 ## 
 
