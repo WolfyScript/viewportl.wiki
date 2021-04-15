@@ -25,3 +25,6 @@ public class YourWindow extends GuiWindow<YourCache> {
 
 }
 ```
+
+To make it easier to access the data of the one who caused the Update there is the GuiUpdate class.
+
