@@ -9,7 +9,6 @@ There are two kinds of active Languages:
 - **Active** Language: Used as the main language. All keys are looked up in it first.
 - **Fallback** Language: Used as a fallback for when keys are not available in the Active Language.
 
-<br>
 Simply export the resource from the jar to the `/lang` folder.  
 Then you can create the `Language` object.
 
