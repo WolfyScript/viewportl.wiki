@@ -25,7 +25,7 @@ The ItemStack can be manipulated using the [ButtonRender](https://github.com/Wol
 ### ActionButton
 Those are the most customizable Buttons.  
 They can run actions when clicked, manipulate the ItemStack it renders, and more.
-See [ButtonActions](https://github.com/WolfyScript/WolfyUtilities/wiki/Buttons#button-functions) to see what can be configured.
+See [Button Functions](https://github.com/WolfyScript/WolfyUtilities/wiki/Buttons#button-functions) to see what can be configured.
 
 ### ToggleButton
 This Button requires two ButtonStates that are static and won't change and will toggle between them each interaction.
