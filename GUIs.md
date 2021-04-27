@@ -7,7 +7,7 @@ By default, the CustomCache class doesn't contain lots of flexibility, so for mo
 ```java
 public class YourCache extends CustomCache {
     
-    public CCCache() {
+    public YourCache() {
         super();
     }   
 
