@@ -3,8 +3,14 @@ The GuiCluster contains global Buttons and child GuiWindows.
 To create a GuiCluster you need to create a class that extends it.
 ```java
 public class YourCluster extends GuiCluster<YourCache> {
+    
+    //Use a constant for your Cluster id
+    public static final String KEY = "your_cluster";
 
-    public static final String KEY = "your_cluster"
+    //Use a constant NamespacedKey for your windows
+    public static final NamespacedKey YOUR_WINDOW = new NamespacedKey(KEY, "your_window");
+
+    //The same for possible global Buttons
 
     public YourCluster (InventoryAPI<YourCache> inventoryAPI) {
         super(inventoryAPI, KEY);
@@ -13,7 +19,7 @@ public class YourCluster extends GuiCluster<YourCache> {
     @Override
     public void onInit() {
         //Called on initialization! Used to register GuiWindows and Buttons.
-        registerWindow();
+        registerWindow(new YourWindow(this));
         registerButton();
     }
 
