@@ -7,3 +7,8 @@ InventoryAPI<CustomCache> invAPI = api.getInventoryAPI(CustomCache.class);
 //For your custom cache
 InventoryAPI<YourCache> invAPI = api.getInventoryAPI(YourCache.class);
 ```
+
+You can register your GuiClusters using the `registerCluster()` like:
+```java
+invAPI.registerCluster(new YourCluster(invAPI));
+```
