@@ -20,3 +20,5 @@ public class YourCluster extends GuiCluster<YourCache> {
 
 The Buttons can be registered inside the onInit().  
 They are registered globally, which means they can be accessed by all child GuiWindows and GuiWindows of other GuiClusters.
+
+To register the GuiCluster into the InventoryAPi see [here](https://github.com/WolfyScript/WolfyUtilities/wiki/InventoryAPI#register-guicluster)!
