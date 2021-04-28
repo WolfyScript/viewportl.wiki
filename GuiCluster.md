@@ -4,8 +4,10 @@ To create a GuiCluster you need to create a class that extends it.
 ```java
 public class YourCluster extends GuiCluster<YourCache> {
 
-    public YourCluster (InventoryAPI<YourCache> inventoryAPI, String id) {
-        super(inventoryAPI, id);
+    public static final String KEY = "your_cluster"
+
+    public YourCluster (InventoryAPI<YourCache> inventoryAPI) {
+        super(inventoryAPI, KEY);
     }
 
     @Override
@@ -17,6 +19,7 @@ public class YourCluster extends GuiCluster<YourCache> {
 
 }
 ```
+It's best practice to have a constant for your cluster id and use it across the plugin to prevent magical values!
 
 The Buttons can be registered inside the onInit().  
 They are registered globally, which means they can be accessed by all child GuiWindows and GuiWindows of other GuiClusters.
