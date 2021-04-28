@@ -4,14 +4,18 @@ Similar to the GuiCluster you need to create a class and extend it with your Cus
 ```java
 public class YourWindow extends GuiWindow<YourCache> {
 
-    public YourWindow(GuiCluster<YourCache> guiCluster, String key, int size) {
-        super(guiCluster, key, size);
+    //These constants can be private because the Buttons are local and can only be accessed inside this GuiWindow! 
+    private static final String YOUR_LOCAL_BUTTON = "your_local_button";
+
+    public YourWindow(GuiCluster<YourCache> guiCluster) {
+        super(guiCluster, YourCluster.YOUR_WINDOW.getKey(), 54); //Use the constant you defined in the the GuiCluster
     }
 
     @Override
     public void onInit() {
         //Called on initialization. Used to register Buttons.
-        registerButton();
+        //For example create a dummy button and use the constant you defined on top!
+        registerButton(new DummyButton(YOUR_LOCAL_BUTTON, Material.BARRIER));
     }
 
     @Override
