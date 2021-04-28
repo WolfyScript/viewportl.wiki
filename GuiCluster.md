@@ -11,6 +11,7 @@ public class YourCluster extends GuiCluster<YourCache> {
     public static final NamespacedKey YOUR_WINDOW = new NamespacedKey(KEY, "your_window");
 
     //The same for possible global Buttons
+    public static final NamespacedKey YOUR_GLOBAL_BUTTON = new NamespacedKey(KEY, "your_global_button");
 
     public YourCluster (InventoryAPI<YourCache> inventoryAPI) {
         super(inventoryAPI, KEY);
@@ -20,7 +21,7 @@ public class YourCluster extends GuiCluster<YourCache> {
     public void onInit() {
         //Called on initialization! Used to register GuiWindows and Buttons.
         registerWindow(new YourWindow(this));
-        registerButton();
+        registerButton(new DummyButton(YOUR_GLOBAL_BUTTON.getKey(), Material.BARRIER));
     }
 
 }
