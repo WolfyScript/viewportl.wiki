@@ -19,8 +19,12 @@ public class YourWindow extends GuiWindow<YourCache> {
     }
 
     @Override
-    public void onUpdateSync(GuiUpdate<YourCache> guiUpdate) {
+    public void onUpdateSync(GuiUpdate<YourCache> update) {
         //Updated sync
+        update.setButton(1, YOUR_LOCAL_BUTTON);
+        update.setButton(2, YourCluster.YOUR_GLOBAL_BUTTON);
+        //As you can see... it can get quite messy if you don't use constants!
+        //You would have duplicate Strings everywhere and it makes it more difficult to maintain!
     }
 
     @Override
