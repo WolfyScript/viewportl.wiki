@@ -1,0 +1,34 @@
+**Coming Soon™ v1.7.4.0**
+
+The new particle effects system is build to be extensible and modular.  
+There are a couple of different modules to change the behavior of effects, and they can be combined for more customizability.
+
+First, the basics of the system. The system consists mainly of two classes, **ParticleEffect** and **ParticleAnimation**.
+
+### ParticleEffect
+ParticleEffects are effects of one specific Particle type over a duration, and only run once.  
+
+Properties:  
+`name` (optional): Display name of the effect, that can be used in-game.  
+`description` (optional): Description of the effect.  
+`icon` (default=FIREWORK_STAR): Icon of the effect.  
+`particle` (required): The particle type. See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html  
+`data` (default=null): The data of the particle. For example, DustOptions (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.DustOptions.html)  
+`offset` (default=[0.0, 0.0, 0.0]): The random offset for the particle.  
+`count` (default=1): The amount of particles.  
+`extra` (default=0): The extra value of the particle. Usually the speed.  
+`timer` (default="wolfyutilities:linear"): The timer that controls the effect and calculates the time increments, etc.  
+`animator` (required): The animator that defines the shape/behavior of the particles.  
+
+### ParticleAnimation
+ParticleAnimations contain multiple ParticleEffects.  
+They have a specified duration in ticks, ParticleEffects can be configured at specific ticks, and they can be repeated.  
+
+Properties:  
+`name` (optional): Display name of the animation, that can be used in-game.  
+`description` (optional): Description of the animation.  
+`icon` (default=FIREWORK_ROCKET): Icon of the animation.  
+`delay` (default=0): The delay in tick after, which the animation is executed.  
+`interval` (default=1): The duration of each interval.  
+`repatitions` (default=1): The amount of times the interval is repeated. If -1 the animation continues forever.  
+`effects` (required, tick=[ParticleEffect]): The ParticleEffects that are run per tick of the interval.
