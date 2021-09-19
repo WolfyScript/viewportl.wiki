@@ -6,7 +6,7 @@ There are a couple of different modules to change the behavior of effects, and t
 First, the basics of the system. The system consists mainly of two classes, **ParticleEffect** and **ParticleAnimation**.
 
 ### ParticleEffect
-ParticleEffects are effects of one specific Particle type over a duration, and only run once.  
+ParticleEffects are effects of one specific Particle type with a specific duration, and only run once.  
 
 Properties:  
 `name` (optional): Display name of the effect, that can be used in-game.  
