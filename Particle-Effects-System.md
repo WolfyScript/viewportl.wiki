@@ -12,8 +12,8 @@ Properties:
 `name` (optional): Display name of the effect, that can be used in-game.  
 `description` (optional): Description of the effect.  
 `icon` (default=FIREWORK_STAR): Icon of the effect.  
-`particle` (required): The particle type. See https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html  
-`data` (default=null): The data of the particle. For example, DustOptions (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.DustOptions.html)  
+`particle` (required): The particle type. See [Particle List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)  
+`data` (default=null): The data of the particle. For example, [DustOptions](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.DustOptions.html)  
 `offset` (default=[0.0, 0.0, 0.0]): The random offset for the particle.  
 `count` (default=1): The amount of particles.  
 `extra` (default=0): The extra value of the particle. Usually the speed.  
