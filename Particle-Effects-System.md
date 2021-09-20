@@ -5,10 +5,10 @@ There are a couple of different modules to change the behavior of effects, and t
 
 First, the basics of the system. The system consists mainly of two classes, **ParticleEffect** and **ParticleAnimation**.
 
-### ParticleEffect
+# ParticleEffect
 ParticleEffects are effects of one specific Particle type with a specific duration, and only run once.  
 
-Properties:  
+#### Properties:  
 `name` (optional): Display name of the effect, that can be used in-game.  
 `description` (optional): Description of the effect.  
 `icon` (default=FIREWORK_STAR): Icon of the effect.  
@@ -19,12 +19,24 @@ Properties:
 `extra` (default=0): The extra value of the particle. Usually the speed.  
 `timer` (default="wolfyutilities:linear"): The timer that controls the effect and calculates the time increments, etc.  
 `animator` (required): The animator that defines the shape/behavior of the particles.  
+<br>
 
-### ParticleAnimation
+## Timer
+The timer manages the runtime of the ParticleEffect, like start value, how to increase each tick, and when it should stop.  
+There are 
+<br>
+
+## Animator
+The animator specifies the actual shape and behavior of the effect.
+<br>
+
+<br><br>     
+
+# ParticleAnimation
 ParticleAnimations contain multiple ParticleEffects.  
 They have a specified duration in ticks, ParticleEffects can be configured at specific ticks, and they can be repeated.  
 
-Properties:  
+#### Properties:  
 `name` (optional): Display name of the animation, that can be used in-game.  
 `description` (optional): Description of the animation.  
 `icon` (default=FIREWORK_ROCKET): Icon of the animation.  
