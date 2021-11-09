@@ -13,10 +13,10 @@ Sometimes however it can be useful for other Buttons too, for example, if you wa
 # Button Functions
 ButtonStates can contain specific functions that are called when they are interacted with, rendered, etc.
 
-- [ButtonAction](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonAction): Called when affected by InventoryInteractEvent
-- [ButtonPostAction](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonPostAction): Called 1 tick after ButtonAction. But only if ButtonAction was actually called!
-- [ButtonPreRender](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonPreRender): Called before the Button is rendered, with inventory from the previous render.
-- [ButtonRender](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonRender): Called whenever the Button is rendered.
+- [ButtonAction](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonsStates/#buttonaction): Called when affected by InventoryInteractEvent
+- [ButtonPostAction](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonsStates/#buttonpostaction): Called 1 tick after ButtonAction. But only if ButtonAction was actually called!
+- [ButtonPreRender](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonsStates/#buttonprerender): Called before the Button is rendered, with inventory from the previous render.
+- [ButtonRender](https://github.com/WolfyScript/WolfyUtilities/wiki/ButtonsStates/#buttonrender): Called whenever the Button is rendered.
 
 ## ButtonAction
 They execute code when affected by the InventoryInteractionEvent and return a boolean to cancel or allow the event.
