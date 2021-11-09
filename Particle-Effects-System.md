@@ -1,6 +1,4 @@
-**Coming Soon™ v1.7.4.0**
-
-The new particle effects system is build to be extensible and modular.  
+The particle effect system is build to be extensible and modular.  
 There are a couple of different modules to change the behavior of effects, and they can be combined for more customizability.
 
 First, the basics of the system. The system consists mainly of two classes, **ParticleEffect** and **ParticleAnimation**.
