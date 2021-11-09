@@ -30,6 +30,3 @@ The ButtonAction however can cancel the input prompt if they return false.
 ### MultipleChoiceButton
 The main use of this Button is when you need a Button with multiple states, that don't change, and you can go through it by clicking.
 Each state is handled the same as an ActionButton with all its functionality.
-
-
-## Functions
