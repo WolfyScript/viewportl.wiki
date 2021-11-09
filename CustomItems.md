@@ -28,6 +28,23 @@ Even though these settings are available and can be changed, they might require 
 #### Custom Furnace Fuel
 You can set specific settings to allow the CustomItem to be used as fuel inside the Furnace.  
 
+### Particle Content
+You can set one particle animation for each type of equipment slot, that will be activated/deactivated accordingly.  
+The animations must be done inside the JSON.  
 
+#### Settings
+- Location `location`: Animation played on any kind of location, if no other type is available.
+    - `animation`: The actual animation value.
+- Block `block`: Animation played when the item is placed as a block.
+    - `animation`: The actual animation value.
+- Entity `entity`: Animation played on entities. (Currently not implemented).
+    - `animation`: The actual animation value.
+- Player `player`: Animations played on players. 
+    - `animation`: The default animation used when no animation is available for the equipment slot.
+    - `head`: Played when equipped on the head.
+    - `chest`: Played when equipped on the chest.
+    - `legs`: Played when equipped on the legs.
+    - `mainHand`: Played when item is in main-hand.
+    - `offHand`: Played when item is in off-hand.
 
 
