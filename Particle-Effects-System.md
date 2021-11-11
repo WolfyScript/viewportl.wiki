@@ -40,5 +40,43 @@ They have a specified duration in ticks, ParticleEffects can be configured at sp
 `icon` (default=FIREWORK_ROCKET): Icon of the animation.  
 `delay` (default=0): The delay in tick after, which the animation is executed.  
 `interval` (default=1): The duration of each interval.  
-`repatitions` (default=1): The amount of times the interval is repeated. If -1 the animation continues forever.  
+`repetitions` (default=1): The amount of times the interval is repeated. If -1 the animation continues forever.  
 `effects` (required, tick=[ParticleEffect]): The ParticleEffects that are run per tick of the interval.
+
+#### Example
+CustomCrafting uses this for the particle animation of the advanced crafting table.
+It just spawns the enchanting table particles with the specified settings.
+```json
+"animation": {
+        "effects" : {
+          "0" : [ {
+            "effect" : {
+              "particle" : "ENCHANTMENT_TABLE",
+              "name" : "",
+              "description" : [ ],
+              "icon" : "FIREWORK_ROCKET",
+              "offset" : [ 0.0, 0.0, 0.0 ],
+              "count" : 2,
+              "extra" : 0.75,
+              "timer" : {
+                "key" : "wolfyutilities:linear",
+                "startValue" : 0.0,
+                "stopValue" : 1.0,
+                "increment" : 1.0
+              },
+              "animator" : {
+                "key" : "wolfyutilities:basic"
+              }
+            },
+            "offset" : [ 0.5, 1.25, 0.5 ],
+            "tick" : 0
+          } ]
+        },
+        "name" : "Advanced Crafting Table",
+        "description" : [ "This is the default effect for the advanced crafting table", "" ],
+        "icon" : "ENCHANTING_TABLE",
+        "delay" : 0,
+        "interval" : 5,
+        "repetitions" : -1
+      }
+```
