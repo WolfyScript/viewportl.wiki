@@ -21,8 +21,35 @@ ParticleEffects are effects of one specific Particle type with a specific durati
 
 ## Timer
 The timer manages the runtime of the ParticleEffect, like start value, how to increase each tick, and when it should stop.  
-There are 
-<br>
+- Linear
+- Pi
+- Random
+
+### Linear
+(`wolfyutilities:linear`)  
+Formula: `t += increment`  
+
+Increases the timer by a specified increment. The increment cannot be 0!
+
+### Pi
+(`wolfyutilities:pi`)  
+Formula: `t += PI / fraction`  
+
+Increases the timer by a fraction of PI. The `fraction` value cannot be 0.  
+If setting the stop value you need to make sure the timer isn't increased indefinitely:  
+If `fraction` is bigger than 0, then the stop value must be bigger than 0!  
+If `fraction` is smaller than 0, then the stop value must be smaller than 0!  
+
+### Random
+(`wolfyutilities:random`)  
+Formula: `t += random.nextDouble() * multiplier`  
+
+Increases the timer by a random amount each run.  
+You can specify a `seed` for the random generator and a multiplier for the random result that output.  
+Each run the timer will choose a random value between 0.0 - 1.0, which is then multiplied with the `multiplier`.  
+
+Important!  
+The stop value for this timer is not affected by the randomness! The timer has a separate counter that counts the runs, and will stop if it reaches the stop value.   
 
 ## Animator
 The animator specifies the actual shape and behavior of the effect.
