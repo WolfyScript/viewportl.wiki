@@ -70,6 +70,7 @@ Spawns the particles in a circle shape of the specified `radius`. The default `r
 There is no option to rotate the circle yet, so it will just lay flat on the z-axis.  
 
 ### Sphere
+(`wolfyutilities:sphere`)  
 Spawns the particle in a spherical shape of the specified `radius`. The default `radius` is 1.  
 
 <br><br>     
