@@ -54,6 +54,23 @@ The stop value for this timer is not affected by the randomness! The timer has a
 ## Animator
 The animator specifies the actual shape and behavior of the effect.
 <br>
+There are currently only three default animators available.
+
+- Basic
+- Circle
+- Sphere
+
+### Basic
+(`wolfyutilities:basic`)  
+This animator has no further options and will just spawn the particle at the given location without any modification.
+
+### Circle
+(`wolfyutilities:circle`)  
+Spawns the particles in a circle shape of the specified `radius`. The default `radius` is 1.  
+There is no option to rotate the circle yet, so it will just lay flat on the z-axis.  
+
+### Sphere
+Spawns the particle in a spherical shape of the specified `radius`. The default `radius` is 1.  
 
 <br><br>     
 
