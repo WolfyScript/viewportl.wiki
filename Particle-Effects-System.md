@@ -32,7 +32,7 @@ Formula: `t += increment`
 Increases the timer by a specified increment. The increment cannot be 0!
 
 ### Pi
-(`wolfyutilities:pi`)  
+(`wolfyutilities:pi_fraction`)  
 Formula: `t += PI / fraction`  
 
 Increases the timer by a fraction of PI. The `fraction` value cannot be 0.  
