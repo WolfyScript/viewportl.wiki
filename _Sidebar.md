@@ -3,17 +3,16 @@
 ### | [CustomItems](./CustomItems)  
 
 ### | GUIs  
-— [**Introduction**](./GUIs)  
-— [**GuiClusters**](./GuiCluster)  
-— [**GuiWindow**](./GuiWindow)  
-— [**Buttons**](./Buttons)
-> 🔹 Dummy  
-> 🔹 Action  
-> 🔹 Toggle   
-> 🔹 ChatInput  
-> 🔹 MultipleChoice  
-
-— [**ButtonStates**](./ButtonStates)  
+* [**Introduction**](./GUIs)  
+* [**GuiClusters**](./GuiCluster)  
+* [**GuiWindow**](./GuiWindow)  
+* [**Buttons**](./Buttons)  
+  * Dummy  
+  * Action  
+  * Toggle   
+  * ChatInput  
+  * MultipleChoice  
+* [**ButtonStates**](./ButtonStates)  
 
 ### | [Particle Effects System](./Particle-Effects-System)
 –– [ParticleEffect](./Particle-Effects-System#particleeffect)  
