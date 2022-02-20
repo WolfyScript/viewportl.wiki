@@ -7,11 +7,12 @@
 — [**GuiClusters**](./GuiCluster)  
 — [**GuiWindow**](./GuiWindow)  
 — [**Buttons**](./Buttons)  
-–––– Dummy  
-–––– Action  
-–––– Toggle   
-–––– ChatInput  
-–––– MultipleChoice  
+* Dummy  
+* Action  
+* Toggle   
+* ChatInput  
+* MultipleChoice  
+
 — [**ButtonStates**](./ButtonStates)  
 
 ### | [Particle Effects System](./Particle-Effects-System)
