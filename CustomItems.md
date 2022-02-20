@@ -1,4 +1,4 @@
-CustomItems are wrappers for ItemStacks (APIReferences, more about that below).  
+CustomItems are wrappers for ItemStacks & items from other plugins (APIReferences, more about that below).  
 
 
 They contain some various extra configuration that add extra features like custom equipment, custom durability, and other options that might require other plugins to work as expected.
