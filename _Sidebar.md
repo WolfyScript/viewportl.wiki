@@ -4,6 +4,7 @@
 
 ### | GUIs  
 * [**Introduction**](./GUIs)  
+  * Structure
   * InventoryAPI
     * Register GuiCluster
     * CustomCache
