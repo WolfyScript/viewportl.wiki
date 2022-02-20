@@ -6,7 +6,7 @@ They contain some various extra configuration that add extra features like custo
 ### Register the CustomItem
 To use the full potential of the CustomItem object, it is required to register it.  
 `registries.getCustomItems().register(CustomItem object);`  
-(See [Registry](../Registry))
+(See [Registry](./Registry))
 
 ### APIReference
 The APIReference references an ItemStack from the registry, an external API, or Spigot.  
