@@ -1,13 +1,13 @@
-### [Languages](./Languages)  
-### [Registry](./Registry)   
-### [CustomItems](./CustomItems)  
+### | [Languages](./Languages)  
+### | [Registry](./Registry)   
+### | [CustomItems](./CustomItems)  
 
-### GUIs  
+### | GUIs  
 * [Introduction](./GUIs)
 * [GuiClusters](./GuiCluster)
 * [GuiWindow](./GuiWindow)
 * [Buttons](./Buttons)
 * [ButtonStates](./ButtonStates)
 
-### [Particle Effects System](./Particle-Effects-System)
+### | [Particle Effects System](./Particle-Effects-System)
 
