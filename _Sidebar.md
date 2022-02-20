@@ -1,3 +1,4 @@
+### | [Home](./Home)
 ### | [Languages](./Languages)  
 ### | [Registry](./Registry)   
 ### | [CustomItems](./CustomItems)  
@@ -24,10 +25,10 @@
     * ButtonRender
 
 ### | [Particle Effects System](./Particle-Effects-System)
-* [ParticleEffect](./Particle-Effects-System#particleeffect)  
+* [**ParticleEffect**](./Particle-Effects-System#particleeffect)  
   * [Timer](./Particle-Effects-System#timer)  
     * Linear
     * Pi
     * Random
   * [Animator](./Particle-Effects-System#animator)  
-* [ParticleAnimation](./Particle-Effects-System#particleanimation)
+* [**ParticleAnimation**](./Particle-Effects-System#particleanimation)
