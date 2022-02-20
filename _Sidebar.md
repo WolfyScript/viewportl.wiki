@@ -6,12 +6,12 @@
 — [**Introduction**](./GUIs)  
 — [**GuiClusters**](./GuiCluster)  
 — [**GuiWindow**](./GuiWindow)  
-— [**Buttons**](./Buttons)  
-* Dummy  
-* Action  
-* Toggle   
-* ChatInput  
-* MultipleChoice  
+— [**Buttons**](./Buttons)
+> 🔹 Dummy  
+> 🔹 Action  
+> 🔹 Toggle   
+> 🔹 ChatInput  
+> 🔹 MultipleChoice  
 
 — [**ButtonStates**](./ButtonStates)  
 
