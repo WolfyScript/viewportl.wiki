@@ -4,6 +4,9 @@
 
 ### | GUIs  
 * [**Introduction**](./GUIs)  
+  * InventoryAPI
+    * Register GuiCluster
+    * CustomCache
 * [**GuiClusters**](./GuiCluster)  
 * [**GuiWindow**](./GuiWindow)  
 * [**Buttons**](./Buttons)  
@@ -13,6 +16,11 @@
   * ChatInput  
   * MultipleChoice  
 * [**ButtonStates**](./ButtonStates)  
+  * ButtonFunctions
+    * ButtonAction
+    * ButtonPostAction
+    * ButtonPreRender
+    * ButtonRender
 
 ### | [Particle Effects System](./Particle-Effects-System)
 –– [ParticleEffect](./Particle-Effects-System#particleeffect)  
