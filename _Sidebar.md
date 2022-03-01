@@ -1,5 +1,5 @@
-## | [Home](./Home)
-## | [Languages](./Languages)  
+### | [Home](./Home)
+### | [Languages](./Languages)  
 ### | [Registry](./Registry)   
 ### | [CustomItems](./CustomItems)  
 
