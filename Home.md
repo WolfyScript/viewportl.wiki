@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/WolfyScript/WolfyUtilities/dev/docs/wu_banner.png" alt="WolfyUtilities Banner" />
+  <img src="https://user-images.githubusercontent.com/41468455/158254076-d856f0db-12a0-4cd8-a186-568a656dd96f.png" alt="WolfyUtilities Banner" />
 </div>
 
 ## WolfyUtilities Wiki
