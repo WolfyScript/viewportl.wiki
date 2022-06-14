@@ -25,3 +25,6 @@ These operators take in one or more boolean values and return another boolean va
 - wolfyutilities:or
 
 ## Value Providers
+Value providers provide specific values, that can be specified via JSON.  
+
+//TODO
