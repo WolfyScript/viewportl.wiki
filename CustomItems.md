@@ -51,4 +51,82 @@ The animations must be done inside the JSON.
     - `mainHand`: Played when item is in main-hand.
     - `offHand`: Played when item is in off-hand.
 
+## Actions
+CustomItems can be configured with Events and Actions now, that are called and executed accordingly.  
+Each CustomItem can have multiple Events with multiple Actions.
 
+The settings can be written straight into the json root of the CustomItem:
+```json5
+"actionSettings": {
+    "events": [
+      {
+        "key": "<event_namespaced_key>",
+        "<event_settings>": "<value>",
+        "actions": [
+          {
+            "key": "<action_namespaced_key>",
+            "<action_settings>": "<value>"
+          },
+          //... more actions
+        ]
+      },
+      //... more events
+    ]
+  }
+```
+
+Events available so far:
+- wolfyutilities:player/interact
+- wolfyutilities:player/consume_item
+- wolfyutilities:player/interact_entity
+- wolfyutilities:player/interact_at_entity
+- wolfyutilities:player/item_break
+- wolfyutilities:player/item_damage
+- wolfyutilities:player/item_drop
+- wolfyutilities:player/item_swap_hand
+- wolfyutilities:player/item_held
+
+Actions available so far:
+- wolfyutilities:player/command
+- wolfyutilities:location/particle_animation
+- wolfyutilities:location/sound
+
+When applying actions to an event, you need to make sure the actions are using the same type or subtype.
+Usually the data type is visible in the key of the actions and events like `player` or `location`
+
+Data types (type → subtype):
+- `location`  
+  - `player`
+    - `playerEvent` - This contains the bukkit event that executed the event.
+  - `entity`
+  - `block`
+
+Here you can see that you can use Actions using the `location` type, in Events using the `player` or `playerEvent`. But not the other way around!
+
+### Example: Command on interaction
+```json5
+"actionSettings" : {
+    "events" : [
+        {
+          "key": "player/interact",
+          //specifies the required action that executes the event.
+          "eventAction": [
+            "RIGHT_CLICK_AIR",
+            "RIGHT_CLICK_BLOCK"
+          ],
+          //Specifies the required hand
+          "hand": [
+            "HAND"
+          ]
+          "actions": [
+            {
+              "key": "player/command",
+              "consoleCommands": [
+                "say clicked item" //PlaceholderAPI is supported for these commands!
+              ]
+            }
+          ]
+        }
+     ]
+  }
+```
