@@ -52,7 +52,7 @@ The animations must be done inside the JSON.
     - `offHand`: Played when item is in off-hand.
 
 ## Actions
-CustomItems can be configured with Events and Actions now, that are called and executed accordingly.  
+CustomItems can be configured with Events and Actions, that are called and executed accordingly.  
 Each CustomItem can have multiple Events with multiple Actions.
 
 The settings can be written straight into the json root of the CustomItem:
