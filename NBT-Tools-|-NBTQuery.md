@@ -21,23 +21,23 @@ Example:
 ## Primitive Settings
 Includes the tag if it matches the specified value.
 
-### String
+#### String
 ```json
 "<tag_key>": "<value>"
 ```
-### Byte
+#### Byte
 ```json5
 "<tag_key>": "<value>b",
 // or
 "<tag_key>": "<value>B"
 ```
-### Short
+#### Short
 ```json5
 "<tag_key>": "<value>s",
 // or
 "<tag_key>": "<value>S"
 ```
-### Integer
+#### Integer
 ```json5
 "<tag_key>": "<value>i",
 // or
@@ -45,13 +45,13 @@ Includes the tag if it matches the specified value.
 // or
 "<tag_key>": <value>
 ```
-### Long
+#### Long
 ```json5
 "<tag_key>": "<value>l",
 // or
 "<tag_key>": "<value>L"
 ```
-### Double
+#### Double
 ```json5
 "<tag_key>": "<value>d",
 // or
@@ -59,7 +59,7 @@ Includes the tag if it matches the specified value.
 // or
 "<tag_key>": <value>
 ```
-### Float
+#### Float
 ```json5
 "<tag_key>": "<value>f",
 // or
