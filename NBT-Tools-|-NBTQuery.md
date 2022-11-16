@@ -68,3 +68,28 @@ Includes the tag if it matches the specified value.
 
 ## Compound
 Includes the Compound Tag with all the children that match the inclusion settings.
+
+### Properties
+`preservePath` (Default: `true`): Keeps the path of the parent and child tags.  
+`includeAll` (Default: `false`): Determines the default value of each `includes` child.  
+`includes` (Default: `{}`): Specifies the includes values of the children. Each child set to `true` will be included.   
+`children` (Default: `{}`): Proceeds to child tags. In case `includes` is not empty, then it only proceeds to included child tags!  
+
+```json5
+"<key_compound0>": {
+  "type": "compound",
+  "preservePath": true, //Optional: keeps the path of the parent and child nodes. Default: true
+  "includesAll": false, //Optional: determines the default value for each `includes` child.
+  //Optional: Only includes and computes the specified children.
+  "includes": {
+    "<child_key>": true, //true/false
+    //If a key is not specified it will use the value from `includesAll`
+  },
+  //Proceed to child nodes. If "includes" is used, then it just proceeds to the included nodes!
+  "children": {
+    "<child_key>": /*<child_settings>*/
+  },
+  //Optional, child keys may be directly written into the root of the compound settings.
+  "<child_key>": /*<child_settings>*/
+}
+```
