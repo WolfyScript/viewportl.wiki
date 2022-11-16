@@ -67,6 +67,8 @@ Includes the tag if it matches the specified value.
 ```
 
 ## Compound Settings
+> type: `compound`
+
 Includes the Compound Tag with all the children that match the inclusion settings.
 
 ### Properties
@@ -95,10 +97,29 @@ Includes the Compound Tag with all the children that match the inclusion setting
 ```
 
 ## List Settings
+> type: `list/<string|byte|short|long|int|double|float>`
+
 Includes the NBT List Tag with the specified values.
 
 ### Properties
 * `values` (Default: `[]`): List of settings for tags to be included.  
   * List entry:  
     * `index` (Optional): Returns the value at the specified index, if it matches the setting.
-    * `value` (Optional, Default: `true`)
+    * `value` (Optional, Default: `true`): The value settings (primitive, compound, etc. depending on list type)
+
+```json5
+"<tag_key>": {
+  "type": "list/<string|byte|short|long|int|double|float>",
+  "values": [
+    {
+      "index": 0, //Optional: Returns the value at the specified index, if it matches the setting.
+      "value": /*value settings*/ //Optional: The value settings (primitive, compound, etc. depending on list type)
+    },
+    //...
+  ]
+}
+```
+
+### Example
+
+
