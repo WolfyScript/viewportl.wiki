@@ -109,7 +109,7 @@ Includes the NBT List Tag with the specified values.
 
 ```json5
 "<tag_key>": {
-  "type": "list/<string|byte|short|long|int|double|float>",
+  "type": "list/<string|byte|short|long|int|double|float|compound>",
   "values": [
     {
       "index": 0, //Optional: Returns the value at the specified index, if it matches the setting.
