@@ -119,7 +119,3 @@ Includes the NBT List Tag with the specified values.
   ]
 }
 ```
-
-### Example
-
-
