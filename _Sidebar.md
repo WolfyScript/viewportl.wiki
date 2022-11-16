@@ -32,3 +32,6 @@
     * Random
   * [Animator](./Particle-Effects-System#animator)  
 * [**ParticleAnimation**](./Particle-Effects-System#particleanimation)
+
+### | NBT Tools
+* [NBTQuery](./NBT-Tools-|-NBTQuery)
