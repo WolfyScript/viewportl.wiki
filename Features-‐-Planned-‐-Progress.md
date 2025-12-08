@@ -18,7 +18,7 @@
 * Interaction across multiple slots
 * 🚧 _sound on interaction_ 
 
-[More Info](../Buttons)
+[More Info](./Buttons)
 
 ### Icon
 * ItemStackSnapshot icon
