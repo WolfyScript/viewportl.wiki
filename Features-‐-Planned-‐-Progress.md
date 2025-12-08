@@ -41,14 +41,18 @@
 
 ## Misc
 ### Persistent State Store
-> 🟢 Complete*
+* Stores data bound to a key in the UI Runtime
+* Data persists when UI is closed and later reopened
 
 ## Platforms
 ### Spigot
-> 🟡 Work in Progress
+* Inventory UI Renderer
+* Inventory Interaction Handler
 
 ### Paper/Folia
-> 🟡 Work in Progress
+* Inventory UI Renderer
+* Inventory Interaction Handler
+* 🚧 Support Folia Scheduler
 
 ### Fabric
 > 🔵 Planned
