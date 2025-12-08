@@ -18,6 +18,8 @@
 * Interaction across multiple slots
 * 🚧 _sound on interaction_ 
 
+[More Info](../Buttons)
+
 ### Icon
 * ItemStackSnapshot icon
 * 🚧 _easier item model support?_
