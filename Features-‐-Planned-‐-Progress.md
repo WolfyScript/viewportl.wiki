@@ -1,42 +1,40 @@
 ## Components
 ### Row
-> 🟡 Work in Progress
-
 * Arranges items in a horizontal space
 * Align items vertically
 * 🚧 _weighted item arrangement_
 
 ### Column
-> 🟡 Work in Progress
-
 * Arranges items in a vertical space 
 * Align items horizontally
 * 🚧 _weighted item arrangement_
 
 ### Box
-> 🟡 Work in Progress
-
-
+* Aligns items using the given option
+* Optionally propagate min constraints
 
 ### Button
-> 🟡 Work in Progress
-
 * On Click callback
 * Interaction across multiple slots
 * 🚧 _sound on interaction_ 
 
 ### Icon
-> 🟡 Work in Progress
+* ItemStackSnapshot icon
+* 🚧 _easier item model support?_
 
 ### Slot
-> 🟡 Work in Progress
+* Stack input
+* Supports Click Events (Spigot)
+* Supports Drag Events (Spigot)
+* 🚧 _Fabric support_
 
 ### Navigation
-> 🟢 Complete*
+* Navigate between Composables based on Navigation Key
+* Path Arguments via Navigation Key
+* Full control over the back stack
+* Inspired by Googles Navigation 3 library
 
 ### View Properties
-> 🟢 Complete*
-
 * Modify the view title, width, height, type
 * Bound to Composable via remember
 * Override parent Composable properties
