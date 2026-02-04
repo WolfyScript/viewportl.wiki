@@ -2,12 +2,12 @@
 ### Row
 * Arranges items in a horizontal space
 * Align items vertically
-* 🚧 _weighted item arrangement_
+* weighted item arrangement
 
 ### Column
 * Arranges items in a vertical space 
 * Align items horizontally
-* 🚧 _weighted item arrangement_
+* weighted item arrangement
 
 ### Box
 * Aligns items using the given option
