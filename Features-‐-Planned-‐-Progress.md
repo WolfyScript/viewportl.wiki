@@ -1,60 +1,68 @@
-## Components
-### Row
+# Components
+
+## Row
 * Arranges items in a horizontal space
 * Align items vertically
 * weighted item arrangement
 
-### Column
+## Column
 * Arranges items in a vertical space 
 * Align items horizontally
 * weighted item arrangement
 
-### Box
+## Box
 * Aligns items using the given option
 * Optionally propagate min constraints
 
-### Button
+## Button
 * On Click callback
 * Interaction across multiple slots
 * 🚧 _sound on interaction_ 
 
 [More Info](./Buttons)
 
-### Icon
+## Scroll Select
+Allows to select one from multiple available options.
+* scroll to select option
+* right-click to submit selected option
+
+This makes use of bundle quick access functionality.
+
+## Icon
 * ItemStackSnapshot icon
 * 🚧 _easier item model support?_
 
-### Slot
+## Slot
 * Stack input
 * Supports Click Events (Spigot)
 * Supports Drag Events (Spigot)
 * 🚧 _Fabric support_
 
-### Navigation
+## Navigation
 * Navigate between Composables based on Navigation Key
 * Path Arguments via Navigation Key
 * Full control over the back stack
 * Inspired by Googles Navigation 3 library
 
-### View Properties
+## View Properties
 * Modify the view title, width, height, type
 * Bound to Composable via remember
 * Override parent Composable properties
 
-## Misc
-### Persistent State Store
+# Misc
+## Persistent State Store
 * Stores data bound to a key in the UI Runtime
 * Data persists when UI is closed and later reopened
 
-## Platforms
-### Spigot
+# Platforms
+## Spigot
 * Inventory UI Renderer
 * Inventory Interaction Handler
 
-### Paper/Folia
+## Paper/Folia
 * Inventory UI Renderer
 * Inventory Interaction Handler
 * 🚧 Support Folia Scheduler
 
-### Fabric
+## Fabric
 > 🔵 Planned
