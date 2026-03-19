@@ -5,10 +5,26 @@
 * Align items vertically
 * weighted item arrangement
 
+## FlowRow
+* Arranges items in a horizontal line, breaking the line when items no longer fit and fills the next, until vertical space is filled or there are no more items.
+* Weighted items in each Row
+* Arrange items horizontally in Row line
+* Align items vertically in each Row line
+* Arrange lines vertically
+* 🚧 vertical fill modifier (filling available height in row)
+
 ## Column
 * Arranges items in a vertical space 
 * Align items horizontally
 * weighted item arrangement
+
+## FlowColumn
+* Arranges items in a vertical column, breaking the column when items no longer fit and fills the next, until horizontal space is filled or there are no more items.
+* Weighted items in each Column
+* Arrange items vertically in Column
+* Align items horizontally in each Column
+* Arrange lines horizontally
+* 🚧 horizontal fill modifier (filling available width in column)
 
 ## Box
 * Aligns items using the given option
