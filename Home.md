@@ -2,9 +2,11 @@
 
 The goal of viewportl is to make the creation of UIs easier and allow for more dynamic, complex, and truly custom UIs, that can be used without any additional client-side mods.
 
-How exactly viewportl is going to achieve this, is still being figured out. Currently, the focus is on inventory-based UIs. They allow the server to present an interface to players, without requiring the players to download any client-side mod.
+Viewportl integrates a UI framework build on the runtime of the very well-known Jetpack Compose, and adapts the system to the Minecraft UI.
 
-Pure Inventory-based UIs are quite limited, but present a good fallback and test ground for the start.
+How exactly viewportl is going to achieve this, is still being figured out. Currently, the focus is on adapting it to inventory-based UIs. They allow the server to present an interface to players, without requiring the players to download any client-side mod.
+
+Pure Inventory-based UIs are quite limited due to their low-resolution grid, but present a good fallback for future systems and are a good test ground for the start.
 
 ### Get Started
 * [Supported Platforms](./Supported-Platforms)
