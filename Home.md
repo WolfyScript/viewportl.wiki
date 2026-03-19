@@ -6,6 +6,6 @@ How exactly viewportl is going to achieve this, is still being figured out. Curr
 
 Pure Inventory-based UIs are quite limited, but present a good fallback and test ground for the start.
 
-For supported Platforms, [see here](./Supported-Platforms).
-
-For an overview of existing UI Components, [see here](./Components).
+### Get Started
+* [Supported Platforms](./Supported-Platforms)
+* [Overview of existing UI Components](./Components)
